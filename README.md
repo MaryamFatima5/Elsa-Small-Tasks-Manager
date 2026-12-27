@@ -1,3 +1,11 @@
+
+
+https://github.com/user-attachments/assets/0962b717-7973-471c-9f3a-43c68a37a3bd
+
+
+
+https://github.com/user-attachments/assets/68d9a652-3d59-4a07-966e-5d9300472ec4
+
 <div align="center">
 
 <img src="docs/elsa-icon.gif" alt="Elsa Voice Assistant Animated Icon" width="140" />
@@ -83,6 +91,14 @@ app/src/main/java/com/example/elsa/
 
 ---
 
-## Download
+## Downl
+
+https://github.com/user-attachments/assets/948c5d1c-ce18-4cf2-a8c6-592fc80dad13
+
+
+
+https://github.com/user-attachments/assets/7d37a84f-ecdc-47da-9e76-241acf95298a
+
+oad
 
 Grab the latest release build directly from the [**Releases**](https://github.com/MaryamFatima5/Elsa/releases) section.
