@@ -1,15 +1,3 @@
-# Elsa Live Demo
-
-https://github.com/user-attachments/assets/220207d7-61a5-45f0-8005-977e4ca53b06
-
-
-
-https://github.com/user-attachments/assets/0962b717-7973-471c-9f3a-43c68a37a3bd
-
-
-
-https://github.com/user-attachments/assets/68d9a652-3d59-4a07-966e-5d9300472ec4
-
 <div align="center">
 
 <img src="docs/elsa-icon.gif" alt="Elsa Voice Assistant Animated Icon" width="140" />
@@ -28,6 +16,17 @@ https://github.com/user-attachments/assets/68d9a652-3d59-4a07-966e-5d9300472ec4
 </div>
 
 ---
+# Elsa Live Demo
+
+https://github.com/user-attachments/assets/220207d7-61a5-45f0-8005-977e4ca53b06
+
+
+
+https://github.com/user-attachments/assets/0962b717-7973-471c-9f3a-43c68a37a3bd
+
+
+
+https://github.com/user-attachments/assets/68d9a652-3d59-4a07-966e-5d9300472ec4
 
 ## Overview
 
