@@ -1,5 +1,9 @@
 
 
+https://github.com/user-attachments/assets/220207d7-61a5-45f0-8005-977e4ca53b06
+
+
+
 https://github.com/user-attachments/assets/0962b717-7973-471c-9f3a-43c68a37a3bd
 
 
@@ -92,8 +96,7 @@ app/src/main/java/com/example/elsa/
 ---
 
 ## Download
-https://github.com/user-attachments/assets/948c5d1c-ce18-4cf2-a8c6-592fc80dad13
-https://github.com/user-attachments/assets/7d37a84f-ecdc-47da-9e76-241acf95298a
+
 Grab the latest release build directly from the [**Releases**](https://github.com/MaryamFatima5/Elsa/releases) section.
 
 
