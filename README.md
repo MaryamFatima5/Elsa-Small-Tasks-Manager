@@ -91,7 +91,7 @@ app/src/main/java/com/example/elsa/
 
 ---
 
-## Downl
+## Download
 
 https://github.com/user-attachments/assets/948c5d1c-ce18-4cf2-a8c6-592fc80dad13
 
@@ -99,6 +99,5 @@ https://github.com/user-attachments/assets/948c5d1c-ce18-4cf2-a8c6-592fc80dad13
 
 https://github.com/user-attachments/assets/7d37a84f-ecdc-47da-9e76-241acf95298a
 
-oad
 
 Grab the latest release build directly from the [**Releases**](https://github.com/MaryamFatima5/Elsa/releases) section.
